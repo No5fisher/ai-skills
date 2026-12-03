@@ -35,7 +35,7 @@ company-analysis-in-buffett-lens/
 ├── scripts/                         compute_metrics.py · buffett_value.py · make_pdf.py
 ├── assets/input_template.json       附录 F 数据模板
 ├── adapters/
-│   ├── chatgpt-gpt-instructions.md  ChatGPT 自定义 GPT 的指令
+│   ├── chatgpt-gpt-instructions.md  备用：ChatGPT 未开放 Skills 时的自定义 GPT 指令
 │   └── generic-system-prompt.md     其他 AI 的通用系统提示
 ├── dist/SKILL-all-in-one.md         单文件版（全部附录内联，适合上传为知识文件）
 └── examples/                        MCK、网易的 Markdown 和 PDF 报告
@@ -47,17 +47,27 @@ company-analysis-in-buffett-lens/
 ```bash
 # Claude Code 或 Claude Desktop
 cp -r company-analysis-in-buffett-lens ~/.claude/skills/
-# claude.ai：在技能（Skills）设置中上传 company-analysis-in-buffett-lens.zip
+# claude.ai：在技能（Skills）设置中上传 company-analysis-in-buffett-lens.zip（同一个 zip 也可上传到 ChatGPT Skills）
 ```
 
-**其他支持 Agent Skills（SKILL.md）规范的工具**（如 OpenClaw、Codex CLI 等）：把整个文件夹复制到该工具的 skills 目录。注意保持目录结构，SKILL.md 用相对路径引用 `references/`、`scripts/`。
+**ChatGPT（按 Skill 安装，首选）**
 
-**ChatGPT（自定义 GPT）**
-1. 新建 GPT，把 `adapters/chatgpt-gpt-instructions.md` 的全文粘贴到 Instructions（约 2,100 字，远低于 8,000 字符上限）。
-2. 在 Knowledge 中上传 `dist/SKILL-all-in-one.md`，以及 `scripts/` 下的三个 `.py` 文件。
-3. 在 Capabilities 中打开 Web Search 和 Code Interpreter & Data Analysis。
+ChatGPT 的 Skills 与 Claude 使用同一套 Agent Skills（SKILL.md）开放规范，所以本技能可以原样安装，不需要改写。
+1. 下载仓库根目录的 `company-analysis-in-buffett-lens.zip`（安装包，不含示例报告）。
+2. 在 ChatGPT 中打开 Skills 页面（侧栏"Plugins"中的 Skills 标签；界面名称以当前版本为准），选择上传 Skill，并上传这个 zip。
+3. 安装后，ChatGPT 会在你要求"用巴菲特视角分析某公司"时自动调用；也可以在对话里用 @ 点名调用。
+4. 建议同时开启联网搜索和代码执行，这样能取到最新财报，三个脚本也能运行。缺哪一项，技能会按附录 K 自动降级。
 
-**Gemini Gems / DeepSeek / Kimi / 豆包 / 通义等**：把 `adapters/generic-system-prompt.md` 粘贴为系统提示（或作为第一条消息），并尽量上传 `dist/SKILL-all-in-one.md`。
+适用范围：Business、Enterprise、Edu 等工作区计划已正式提供 Skills（企业管理员可能需要先在工作区设置中开启）；Free、Go、Plus、Pro 等个人计划目前是 Beta，正在逐步开放。
+
+**Codex 及其他支持 Agent Skills 规范的工具**（如 OpenClaw）：把整个文件夹复制到该工具的 skills 目录，Codex 为 `.agents/skills/`。注意保持目录结构，SKILL.md 用相对路径引用 `references/`、`scripts/`。
+
+**备用：ChatGPT 账号还没开放 Skills 时，用自定义 GPT**
+1. 新建 GPT，把 `adapters/chatgpt-gpt-instructions.md` 的全文粘贴到 Instructions（约 2,100 字，低于 8,000 字符上限）。
+2. 在 Knowledge 中上传 `dist/SKILL-all-in-one.md` 和 `scripts/` 下的三个 `.py` 文件。
+3. 打开 Web Search 和 Code Interpreter & Data Analysis。
+
+**Gemini Gems / DeepSeek / Kimi / 豆包 / 通义等不支持 Skills 的平台**：把 `adapters/generic-system-prompt.md` 粘贴为系统提示（或作为第一条消息），并尽量上传 `dist/SKILL-all-in-one.md`。
 
 ## 不同平台的能力差异与降级
 
