@@ -1,0 +1,57 @@
+{
+  "_说明": "每年一个对象，按年份升序。缺失填 null。金额统一单位（如百万）。A股 net_income 建议填扣非净利润，并在 net_income_reported 填归母净利润。现金流出项（capex、dividends_paid、buybacks、acquisitions、lease_principal_paid、interest_paid）一律填正数。",
+  "meta": {
+    "company": "公司名",
+    "ticker": "代码",
+    "market": "US | CN-A | HK | CA",
+    "standard": "US GAAP | CAS | IFRS",
+    "currency": "USD",
+    "unit": "百万",
+    "sector_type": "general | pc_insurance | life_insurance",
+    "interest_paid_in_financing": false
+  },
+  "years": [
+    {
+      "year": 2024,
+      "revenue": null,
+      "gross_profit": null,
+      "operating_income": null,
+      "pretax_income": null,
+      "income_tax": null,
+      "net_income": null,
+      "net_income_reported": null,
+      "d_and_a": null,
+      "sbc": null,
+      "ocf": null,
+      "capex": null,
+      "acquisitions": null,
+      "lease_principal_paid": null,
+      "interest_paid": null,
+      "dividends_paid": null,
+      "buybacks": null,
+      "share_issuance": null,
+      "shares_diluted": null,
+      "accounts_receivable": null,
+      "inventory": null,
+      "accounts_payable": null,
+      "contract_liabilities": null,
+      "cash": null,
+      "total_debt": null,
+      "goodwill": null,
+      "intangibles": null,
+      "ppe_net": null,
+      "total_assets": null,
+      "total_equity": null,
+      "market_cap_year_end": null,
+
+      "combined_ratio": null,
+      "underwriting_profit": null,
+      "float": null,
+      "prior_year_reserve_development": null,
+      "book_value_per_share": null,
+      "nbv": null,
+      "embedded_value": null,
+      "csm": null
+    }
+  ]
+}
