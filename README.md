@@ -7,6 +7,21 @@
 | 技能 | 说明 | 安装 |
 |---|---|---|
 | [chinese-cuisine-framework](chinese-cuisine-framework/) | 中餐烹饪领域知识框架 —— 以火候/调味/刀工/食材四支柱 + 菜系坐标系构成的决策框架，让 AI 从原理推断做法而非背菜谱 | `unzip chinese-cuisine-framework.zip -d <skills 目录>` 或直接复制目录；详见 [INSTALL.md](INSTALL.md) |
+| [company-analysis-in-buffett-lens](company-analysis-in-buffett-lens/) | 巴菲特四大信条企业分析：按《巴菲特之道》十二原则检验商业、管理、财务、价值，用所有者收益模型估值并反推买入价，十年回报拆解，再用巴菲特人物视角复核；输出 Markdown 与投行式 PDF。兼容 Claude、Agent Skills 工具、ChatGPT 自定义 GPT 及其他 AI | 复制目录或 `unzip company-analysis-in-buffett-lens.zip -d <skills 目录>`；ChatGPT 等见 [该技能 README](company-analysis-in-buffett-lens/README.md) |
+
+---
+
+## company-analysis-in-buffett-lens
+
+> 献给沃伦·巴菲特（1930–2026）。巴菲特的肉体下线了，他留下的思想和眼睛上线了。
+
+- **四大信条、十二原则**：商业 B1–B3、管理 M1–M3、财务 F1–F4、价值 V1–V2，逐条评分；结论从五个标签中选一个（值得拥有，价格合适 / 值得拥有，等待价格 / 观察 / 能力圈外 / 回避）
+- **事实层由脚本计算**：`compute_metrics.py`（所有者收益、Cash ROE、增量回报）、`buffett_value.py`（两阶段公允价、目标回报反推、十年回看）、`make_pdf.py`（投行式 PDF）
+- **人物视角复核**：整合同仓库的 [`warren-buffett-perspective`](warren-buffett-perspective/)，包括五个心智模型及其局限、八条决策启发式，以及报告末尾的"致股东的一页信"
+- **跨平台**：Agent Skills 规范的目录版；单文件版（`dist/SKILL-all-in-one.md`）；ChatGPT 自定义 GPT 指令；其他 AI 的通用系统提示
+- **示例**：[麦克森](company-analysis-in-buffett-lens/examples/)（好生意、贵价格）、[网易](company-analysis-in-buffett-lens/examples/)（便宜价格、生意待证）
+
+详见 [company-analysis-in-buffett-lens/README.md](company-analysis-in-buffett-lens/README.md)。
 
 ---
 
