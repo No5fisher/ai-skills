@@ -1672,9 +1672,7 @@ if __name__ == "__main__":
 
 **平台安装方式**（详见仓库中的 README）：
 - **Claude**（claude.ai、Claude Code、Claude Desktop）：把整个文件夹上传或复制到 skills 目录。
-- **其他支持 Agent Skills（SKILL.md）规范的工具**：同上，直接复制文件夹即可。
-- **ChatGPT（自定义 GPT）**：
-  - 把 `adapters/chatgpt-gpt-instructions.md` 的内容粘贴到"Instructions"（不超过 8,000 字符）；
-  - 把 `dist/SKILL-all-in-one.md` 和 `scripts/` 下的三个脚本上传为 Knowledge；
-  - 打开 Web Search 和 Code Interpreter。
-- **Gemini Gems、DeepSeek、Kimi、豆包等**：把 `adapters/generic-system-prompt.md` 粘贴为系统提示或第一条消息，再上传 `dist/SKILL-all-in-one.md`。
+- **ChatGPT（按 Skill 安装，首选）**：ChatGPT 的 Skills 采用同一套 Agent Skills（SKILL.md）开放规范。在 ChatGPT 的 Skills 页面（侧栏"Plugins"中的 Skills 标签，界面名称以当前版本为准）上传 `company-analysis-in-buffett-lens.zip`，安装后可以自动触发，也可以在对话里用 @ 点名调用。
+- **Codex 及其他支持 Agent Skills 规范的工具**：把整个文件夹复制到该工具的 skills 目录（Codex 为 `.agents/skills/`）。
+- **ChatGPT 账号暂未开放 Skills 时（备用）**：建一个自定义 GPT，把 `adapters/chatgpt-gpt-instructions.md` 粘贴到 Instructions，再把 `dist/SKILL-all-in-one.md` 和三个脚本上传为 Knowledge。
+- **Gemini Gems、DeepSeek、Kimi、豆包等不支持 Skills 的平台**：把 `adapters/generic-system-prompt.md` 粘贴为系统提示或第一条消息，再上传 `dist/SKILL-all-in-one.md`。
