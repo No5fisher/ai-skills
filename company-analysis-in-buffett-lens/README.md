@@ -1,4 +1,4 @@
-# Company Analysis in Buffett Lens · 巴菲特四大信条企业分析
+# Company Analysis in Buffett Lens · 巴菲特之眼永生之企业分析
 
 > 献给沃伦·巴菲特（1930–2026）。巴菲特的肉体下线了，他留下的思想和眼睛上线了。
 
